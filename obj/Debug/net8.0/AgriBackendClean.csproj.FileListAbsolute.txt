@@ -175,3 +175,4 @@ C:\Users\huavvei\app-agri\AgriBackendClean\obj\Debug\net8.0\refint\AgriBackendCl
 C:\Users\huavvei\app-agri\AgriBackendClean\obj\Debug\net8.0\AgriBackendClean.pdb
 C:\Users\huavvei\app-agri\AgriBackendClean\obj\Debug\net8.0\AgriBackendClean.genruntimeconfig.cache
 C:\Users\huavvei\app-agri\AgriBackendClean\obj\Debug\net8.0\ref\AgriBackendClean.dll
+C:\Users\huavvei\app-agri\AgriBackendClean\obj\Debug\net8.0\AgriBackendClean.sourcelink.json

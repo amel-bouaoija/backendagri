@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AgriBackendClean")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59ca5327a2d2ea1451f45bd0716600683297cb68")]
 [assembly: System.Reflection.AssemblyProductAttribute("AgriBackendClean")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AgriBackendClean")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
